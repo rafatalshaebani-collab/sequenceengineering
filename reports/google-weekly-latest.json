@@ -1,56 +1,48 @@
 {
   "mode": "live",
   "period": {
-    "start": "2026-11-16",
-    "end": "2026-11-22",
-    "previous_start": "2026-11-09",
-    "previous_end": "2026-11-15"
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "previous_start": "2026-11-16",
+    "previous_end": "2026-11-22"
   },
   "ga4": {
     "current": {
+      "totals": [
+        9.0,
+        16.0,
+        20.0
+      ]
+    },
+    "previous": {
       "totals": [
         17.0,
         21.0,
         23.0
       ]
     },
-    "previous": {
-      "totals": [
-        23.0,
-        28.0,
-        31.0
-      ]
-    },
     "top_pages": [
       [
         "/",
-        "17"
+        "18"
       ],
       [
-        "/contact",
-        "2"
+        "/insights",
+        "1"
       ],
       [
         "/renewable-energy",
-        "2"
-      ],
-      [
-        "/services",
-        "2"
+        "1"
       ]
     ],
     "sources": [
-      [
-        "(direct) / (none)",
-        "10"
-      ],
       [
         "google / organic",
         "9"
       ],
       [
-        "chatgpt.com / ai-assistant",
-        "2"
+        "(direct) / (none)",
+        "7"
       ]
     ]
   },
@@ -58,12 +50,95 @@
     "current": [
       {
         "keys": [
+          "engineering sequence"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "renewable energy infrastructure engineering advisory"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 44.57142857142857
+      },
+      {
+        "keys": [
+          "renewable energy project execution"
+        ],
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 48.53333333333333
+      },
+      {
+        "keys": [
+          "seq engineering"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "sequence australia"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "keys": [
+          "sequence energy"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 12
+      },
+      {
+        "keys": [
           "sequence engineering"
         ],
-        "clicks": 2,
-        "impressions": 11,
-        "ctr": 0.18181818181818182,
-        "position": 4.545454545454545
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 5.3478260869565215
+      },
+      {
+        "keys": [
+          "sequence-energy"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "keys": [
+          "sequence-energy reviews"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 33
+      }
+    ],
+    "previous": [
+      {
+        "keys": [
+          "sequence engineering"
+        ],
+        "clicks": 3,
+        "impressions": 16,
+        "ctr": 0.1875,
+        "position": 4.375
       },
       {
         "keys": [
@@ -79,18 +154,18 @@
           "renewable energy infrastructure engineering advisory"
         ],
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 18,
         "ctr": 0,
-        "position": 53.57142857142857
+        "position": 53.388888888888886
       },
       {
         "keys": [
           "renewable energy project execution"
         ],
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 16,
         "ctr": 0,
-        "position": 58.5
+        "position": 53.3125
       },
       {
         "keys": [
@@ -127,143 +202,15 @@
         "impressions": 2,
         "ctr": 0,
         "position": 9
-      }
-    ],
-    "previous": [
-      {
-        "keys": [
-          "sequence engineering"
-        ],
-        "clicks": 3,
-        "impressions": 19,
-        "ctr": 0.15789473684210525,
-        "position": 5.421052631578948
-      },
-      {
-        "keys": [
-          "sequence engineering pty ltd"
-        ],
-        "clicks": 1,
-        "impressions": 1,
-        "ctr": 1,
-        "position": 1
       },
       {
         "keys": [
           "sequenceengineering.com.au"
         ],
-        "clicks": 1,
-        "impressions": 5,
-        "ctr": 0.2,
-        "position": 1
-      },
-      {
-        "keys": [
-          "energy project delivery"
-        ],
-        "clicks": 0,
-        "impressions": 10,
-        "ctr": 0,
-        "position": 83.8
-      },
-      {
-        "keys": [
-          "renewable energy infrastructure engineering advisory"
-        ],
-        "clicks": 0,
-        "impressions": 9,
-        "ctr": 0,
-        "position": 44
-      },
-      {
-        "keys": [
-          "renewable energy project execution"
-        ],
-        "clicks": 0,
-        "impressions": 21,
-        "ctr": 0,
-        "position": 74.95238095238095
-      },
-      {
-        "keys": [
-          "sequence australia"
-        ],
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 7.333333333333333
-      },
-      {
-        "keys": [
-          "sequence electrical"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "keys": [
-          "sequence energy"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "keys": [
-          "sequence engineering llc seqengineering.com company"
-        ],
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 8.25
-      },
-      {
-        "keys": [
-          "sequence engineering llc seqengineering.com company services"
-        ],
-        "clicks": 0,
-        "impressions": 68,
-        "ctr": 0,
-        "position": 8.205882352941178
-      },
-      {
-        "keys": [
-          "sequence engineering llc seqengineering.com company what does it do"
-        ],
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 7.625
-      },
-      {
-        "keys": [
-          "sequence engineering llc seqengineering.com what does company do"
-        ],
-        "clicks": 0,
-        "impressions": 17,
-        "ctr": 0,
-        "position": 9.117647058823529
-      },
-      {
-        "keys": [
-          "sequence-energy"
-        ],
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 11.25
-      },
-      {
-        "keys": [
-          "sequence-energy reviews"
-        ],
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 6
+        "position": 36
       }
     ],
     "top_pages": [
@@ -271,28 +218,37 @@
         "keys": [
           "https://sequenceengineering.com.au/"
         ],
-        "clicks": 4,
-        "impressions": 39,
-        "ctr": 0.10256410256410256,
-        "position": 14.794871794871796
+        "clicks": 2,
+        "impressions": 44,
+        "ctr": 0.045454545454545456,
+        "position": 13.727272727272727
+      },
+      {
+        "keys": [
+          "https://sequenceengineering.com.au/about"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
       },
       {
         "keys": [
           "https://sequenceengineering.com.au/contact"
         ],
-        "clicks": 1,
-        "impressions": 9,
-        "ctr": 0.1111111111111111,
-        "position": 53.111111111111114
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 21.142857142857142
       },
       {
         "keys": [
           "https://sequenceengineering.com.au/insights"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 13,
         "ctr": 0,
-        "position": 1
+        "position": 5.615384615384615
       },
       {
         "keys": [
@@ -301,32 +257,32 @@
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 1
+        "position": 3.5
       },
       {
         "keys": [
           "https://sequenceengineering.com.au/renewable-energy"
         ],
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 18,
         "ctr": 0,
-        "position": 59.72727272727273
+        "position": 44.5
       },
       {
         "keys": [
           "https://sequenceengineering.com.au/services"
         ],
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 10,
         "ctr": 0,
-        "position": 5.125
+        "position": 13.1
       },
       {
         "keys": [
           "https://sequenceengineering.com.au/terms"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 1
       }

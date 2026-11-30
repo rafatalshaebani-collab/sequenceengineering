@@ -1,37 +1,37 @@
 # Sequence Engineering Weekly Google Report
 
-Period: 2026-11-16 to 2026-11-22
-Previous period: 2026-11-09 to 2026-11-15
+Period: 2026-11-23 to 2026-11-29
+Previous period: 2026-11-16 to 2026-11-22
 
 ## GA4 overview
 
 | Metric | Current | Previous | Change |
 |---|---:|---:|---:|
-| Active users | 17 | 23 | -26.1% |
-| Sessions | 21 | 28 | -25.0% |
-| Page views | 23 | 31 | -25.8% |
+| Active users | 9 | 17 | -47.1% |
+| Sessions | 16 | 21 | -23.8% |
+| Page views | 20 | 23 | -13.0% |
 
 ## Top pages by views
 
 | Page | Views |
 |---|---:|
-| `/` | 17 |
-| `/contact` | 2 |
-| `/renewable-energy` | 2 |
-| `/services` | 2 |
+| `/` | 18 |
+| `/insights` | 1 |
+| `/renewable-energy` | 1 |
 
 ## Top Search Console queries
 
 | Query | Clicks | Impressions | CTR | Position |
 |---|---:|---:|---:|---:|
-| sequence engineering | 2 | 11 | 18.18% | 4.5 |
-| renewable energy project execution | 0 | 8 | 0.00% | 58.5 |
-| renewable energy infrastructure engineering advisory | 0 | 7 | 0.00% | 53.6 |
-| energy project delivery | 0 | 2 | 0.00% | 90.5 |
-| sequence-energy | 0 | 2 | 0.00% | 3.0 |
-| sequence-energy reviews | 0 | 2 | 0.00% | 9.0 |
-| seq engineering | 0 | 1 | 0.00% | 6.0 |
-| sequence energy | 0 | 1 | 0.00% | 11.0 |
+| sequence engineering | 0 | 23 | 0.00% | 5.3 |
+| renewable energy project execution | 0 | 15 | 0.00% | 48.5 |
+| renewable energy infrastructure engineering advisory | 0 | 7 | 0.00% | 44.6 |
+| sequence energy | 0 | 4 | 0.00% | 12.0 |
+| sequence-energy reviews | 0 | 2 | 0.00% | 33.0 |
+| engineering sequence | 0 | 1 | 0.00% | 2.0 |
+| seq engineering | 0 | 1 | 0.00% | 5.0 |
+| sequence australia | 0 | 1 | 0.00% | 1.0 |
+| sequence-energy | 0 | 1 | 0.00% | 19.0 |
 
 ## SEO opportunities
 
