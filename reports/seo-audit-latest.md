@@ -1,13 +1,13 @@
 # Sequence Engineering SEO / AEO / GEO Audit
 
-Generated: 2026-12-07
+Generated: 2026-12-14
 
 This is a review report. It does not change or publish site content.
 
 ## Summary
 
-- Pages checked: 15
-- Issues found: 0
+- Pages checked: 16
+- Issues found: 1
 - Pages with no issues: 15
 
 ## Page checks
@@ -56,6 +56,15 @@ This is a review report. It does not change or publish site content.
 - JSON-LD blocks: 5
 - Images / internal links: 2 / 21
 - Status: baseline checks passed
+
+### [insights/bess-grid-connection-australia-owner-side-guide.html](https://sequenceengineering.com.au/insights/bess-grid-connection-australia-owner-side-guide)
+
+- Title: `BESS Grid Connection Australia: Owner’s Engineer Guide | Sequence Engineering`
+- Description: `Learn how BESS engineering consultants in Australia manage grid connection, NSP engagement, performance standards, procurement and commissioning.`
+- H1 count: 1
+- JSON-LD blocks: 6
+- Images / internal links: 2 / 23
+- Issues: Title length 77 (target 30-65)
 
 ### [insights/bess-procurement-technical-risks.html](https://sequenceengineering.com.au/insights/bess-procurement-technical-risks)
 
@@ -107,8 +116,8 @@ This is a review report. It does not change or publish site content.
 - Title: `Sequence Insights | Sequence Engineering Australia`
 - Description: `Technical articles from Sequence Engineering on renewable energy handover, owner-side control, BESS procurement, grid connection and commissioning.`
 - H1 count: 1
-- JSON-LD blocks: 5
-- Images / internal links: 2 / 23
+- JSON-LD blocks: 6
+- Images / internal links: 2 / 24
 - Status: baseline checks passed
 
 ### [privacy-policy.html](https://sequenceengineering.com.au/privacy-policy)
@@ -126,7 +135,7 @@ This is a review report. It does not change or publish site content.
 - Description: `Dedicated renewable energy engineering page for solar, BESS, hybrid projects, owner’s engineer services, construction support and lifecycle delivery in Australia.`
 - H1 count: 1
 - JSON-LD blocks: 6
-- Images / internal links: 2 / 18
+- Images / internal links: 2 / 19
 - Status: baseline checks passed
 
 ### [services.html](https://sequenceengineering.com.au/services)
@@ -135,7 +144,7 @@ This is a review report. It does not change or publish site content.
 - Description: `Engineering services for renewable energy, BESS, grid connection, electrical design, high voltage, commissioning and owner’s engineer support across Australia.`
 - H1 count: 1
 - JSON-LD blocks: 6
-- Images / internal links: 2 / 20
+- Images / internal links: 2 / 21
 - Status: baseline checks passed
 
 ### [terms.html](https://sequenceengineering.com.au/terms)
