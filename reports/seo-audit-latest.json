@@ -55,7 +55,7 @@
     "h2_count": 1,
     "schema_blocks": 5,
     "images": 2,
-    "internal_links": 19,
+    "internal_links": 20,
     "issues": [],
     "notes": []
   },
@@ -77,7 +77,7 @@
   {
     "file": "insights/bess-grid-connection-australia-owner-side-guide.html",
     "url": "https://sequenceengineering.com.au/insights/bess-grid-connection-australia-owner-side-guide",
-    "title": "BESS Grid Connection Australia: Owner’s Engineer Guide | Sequence Engineering",
+    "title": "BESS Grid Connection Australia | Sequence Engineering",
     "description": "Learn how BESS engineering consultants in Australia manage grid connection, NSP engagement, performance standards, procurement and commissioning.",
     "h1": [
       "BESS Grid Connection in Australia: An Owner-Side Guide to Delivery and Commissioning"
@@ -86,9 +86,7 @@
     "schema_blocks": 6,
     "images": 2,
     "internal_links": 23,
-    "issues": [
-      "Title length 77 (target 30-65)"
-    ],
+    "issues": [],
     "notes": []
   },
   {
@@ -207,7 +205,7 @@
     "h2_count": 1,
     "schema_blocks": 6,
     "images": 2,
-    "internal_links": 19,
+    "internal_links": 22,
     "issues": [],
     "notes": []
   },
@@ -222,7 +220,7 @@
     "h2_count": 1,
     "schema_blocks": 6,
     "images": 2,
-    "internal_links": 21,
+    "internal_links": 22,
     "issues": [],
     "notes": []
   },
